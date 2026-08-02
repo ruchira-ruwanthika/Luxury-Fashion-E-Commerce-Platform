@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LUXORA — Luxury Fashion House</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== PRELOADER ===== -->
+<div id="preloader"><div class="preloader-mark">LUXORA</div></div>
+
+<!-- ===== TOP UTILITY BAR ===== -->
+<div class="utility-bar">
+  <p>Complimentary shipping on orders over $300 — <span>Use code LUXORA10 at checkout</span></p>
+</div>
+
+<!-- ===== HEADER ===== -->
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <button class="icon-btn mobile-only" id="menuToggle" aria-label="Open menu">
+      <span class="burger"></span>
+    </button>
+
+    <a href="#/home" class="logo">LUXORA</a>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="#/shop?cat=Women" class="nav-link">Women</a>
+      <a href="#/shop?cat=Men" class="nav-link">Men</a>
+      <a href="#/shop?cat=Shoes" class="nav-link">Shoes</a>
+      <a href="#/shop?cat=Bags" class="nav-link">Bags</a>
+      <a href="#/shop?cat=Watches" class="nav-link">Watches</a>
+      <a href="#/shop?cat=Jewellery" class="nav-link">Jewellery</a>
+      <a href="#/shop?cat=Sale" class="nav-link sale-link">Sale</a>
+    </nav>
+
+    <div class="header-icons">
+      <button class="icon-btn" id="searchToggle" aria-label="Search">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      </button>
+      <a href="#/account" class="icon-btn" aria-label="Account">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg>
+      </a>
+      <a href="#/wishlist" class="icon-btn" aria-label="Wishlist">
+        <svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.7-10-9.3C.4 8.2 2 4.5 5.7 4c2-.3 3.8.7 4.3 2.2C10.5 4.7 12.3 3.7 14.3 4c3.7.5 5.3 4.2 3.7 7.7C15.5 16.3 12 21 12 21z"/></svg>
+        <span class="badge" id="wishlistCount">0</span>
+      </a>
+      <a href="#/cart" class="icon-btn" aria-label="Cart">
+        <svg viewBox="0 0 24 24"><path d="M3 4h2l2.6 12.4a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.6L21 8H6"/><circle cx="10" cy="21" r="1"/><circle cx="18" cy="21" r="1"/></svg>
+        <span class="badge" id="cartCount">0</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Search overlay -->
+  <div class="search-overlay" id="searchOverlay">
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Search for products, categories…" autocomplete="off">
+      <button id="searchClose" class="icon-btn">&times;</button>
+    </div>
+    <div id="searchResults" class="search-results"></div>
+  </div>
+</header>
+
+<!-- Mobile Nav Drawer -->
+<div class="mobile-drawer" id="mobileDrawer">
+  <div class="drawer-head">
+    <span class="logo">LUXORA</span>
+    <button id="drawerClose" class="icon-btn">&times;</button>
+  </div>
+  <nav class="drawer-nav">
+    <a href="#/home">Home</a>
+    <a href="#/shop?cat=Women">Women</a>
+    <a href="#/shop?cat=Men">Men</a>
+    <a href="#/shop?cat=Shoes">Shoes</a>
+    <a href="#/shop?cat=Bags">Bags</a>
+    <a href="#/shop?cat=Watches">Watches</a>
+    <a href="#/shop?cat=Jewellery">Jewellery</a>
+    <a href="#/shop?cat=Sale" class="sale-link">Sale</a>
+    <hr>
+    <a href="#/account">My Account</a>
+    <a href="#/wishlist">Wishlist</a>
+    <a href="#/cart">Shopping Bag</a>
+  </nav>
+</div>
+<div class="drawer-backdrop" id="drawerBackdrop"></div>
+
+<main id="app">
+
+  <!-- =========================================================
+       HOME PAGE
+  ========================================================== -->
+  <section class="page" id="page-home" data-page="home">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1600&q=80" alt="Editorial fashion image">
+      </div>
+      <div class="hero-content">
+        <p class="eyebrow">The Autumn Atelier Edit — 2026</p>
+        <h1>Quiet luxury,<br>worn loudly.</h1>
+        <p class="hero-sub">Considered pieces from the world's most storied maisons, curated for a wardrobe that never shouts and never fades.</p>
+        <a href="#/shop?cat=Women" class="btn btn-gold">Discover the Edit</a>
+      </div>
+      <div class="hero-marquee">
+        <div class="marquee-track">
+          <span>WOMEN</span><span>MEN</span><span>SHOES</span><span>BAGS</span><span>WATCHES</span><span>JEWELLERY</span>
+          <span>WOMEN</span><span>MEN</span><span>SHOES</span><span>BAGS</span><span>WATCHES</span><span>JEWELLERY</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section class="section categories-section">
+      <div class="section-head">
+        <p class="eyebrow">Shop by Category</p>
+        <h2>Every Occasion, Considered</h2>
+      </div>
+      <div class="category-grid" id="categoryGrid"></div>
+    </section>
+
+    <!-- NEW ARRIVALS -->
+    <section class="section">
+      <div class="section-head split">
+        <div>
+          <p class="eyebrow">Just In</p>
+          <h2>New Arrivals</h2>
+        </div>
+        <a href="#/shop?filter=new" class="text-link">View All →</a>
+      </div>
+      <div class="product-grid" id="newArrivalsGrid"></div>
+    </section>
+
+    <!-- COLLECTION BANNER -->
+    <section class="collection-banner">
+      <div class="collection-banner-inner">
+        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1400&q=80" alt="Collection">
+        <div class="collection-copy">
+          <p class="eyebrow">Limited Collection</p>
+          <h2>The Ivory Room</h2>
+          <p>Twelve pieces, one silhouette language. A study in restraint, cut from silk, cashmere and hand-finished leather.</p>
+          <a href="#/shop?cat=Women" class="btn btn-outline-light">Explore the Collection</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- BEST SELLERS -->
+    <section class="section">
+      <div class="section-head split">
+        <div>
+          <p class="eyebrow">Most Coveted</p>
+          <h2>Best Sellers</h2>
+        </div>
+        <a href="#/shop?filter=bestseller" class="text-link">View All →</a>
+      </div>
+      <div class="product-grid" id="bestSellersGrid"></div>
+    </section>
+
+    <!-- LOOKBOOK / TWO COLLECTIONS -->
+    <section class="section lookbook-section">
+      <div class="lookbook-grid">
+        <a href="#/shop?cat=Men" class="lookbook-card">
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=900&q=80" alt="Men's tailoring">
+          <div class="lookbook-caption"><p class="eyebrow">For Him</p><h3>Tailored Restraint</h3></div>
+        </a>
+        <a href="#/shop?cat=Jewellery" class="lookbook-card">
+          <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=900&q=80" alt="Fine jewellery">
+          <div class="lookbook-caption"><p class="eyebrow">Fine Jewellery</p><h3>Heirlooms in Waiting</h3></div>
+        </a>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section testimonials-section">
+      <div class="section-head center">
+        <p class="eyebrow">Clientele</p>
+        <h2>Words From The House List</h2>
+      </div>
+      <div class="testimonial-track" id="testimonialTrack"></div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter-section">
+      <div class="newsletter-inner">
+        <p class="eyebrow">Join The House</p>
+        <h2>Be first to the next edit</h2>
+        <p>Private previews, atelier stories and early access to limited runs — directly to your inbox.</p>
+        <form id="newsletterForm" class="newsletter-form">
+          <input type="email" required placeholder="Enter your email address">
+          <button type="submit" class="btn btn-gold">Subscribe</button>
+        </form>
+        <p class="form-msg" id="newsletterMsg"></p>
+      </div>
+    </section>
+
+  </section>
+
+  <!-- =========================================================
+       SHOP / LISTING PAGE
+  ========================================================== -->
+  <section class="page" id="page-shop" data-page="shop">
+    <div class="shop-banner">
+      <h1 id="shopTitle">Shop All</h1>
+      <p id="shopBreadcrumb">Home / Shop</p>
+    </div>
+    <div class="shop-layout">
+      <aside class="shop-filters" id="shopFilters">
+        <div class="filter-block">
+          <h4>Search</h4>
+          <input type="text" id="shopSearchInput" placeholder="Search products…">
+        </div>
+        <div class="filter-block">
+          <h4>Category</h4>
+          <div class="filter-options" id="filterCategory"></div>
+        </div>
+        <div class="filter-block">
+          <h4>Price Range</h4>
+          <input type="range" id="priceRange" min="0" max="5000" step="50" value="5000">
+          <p class="price-range-label">Up to $<span id="priceRangeVal">5000</span></p>
+        </div>
+        <div class="filter-block">
+          <h4>Size</h4>
+          <div class="filter-options" id="filterSize"></div>
+        </div>
+        <button class="btn btn-outline-dark" id="clearFilters" style="width:100%;margin-top:10px;">Clear Filters</button>
+      </aside>
+      <div class="shop-main">
+        <div class="shop-toolbar">
+          <p id="resultCount">0 results</p>
+          <select id="sortSelect">
+            <option value="featured">Sort: Featured</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="newest">Newest First</option>
+            <option value="rating">Top Rated</option>
+          </select>
+        </div>
+        <div class="product-grid" id="shopGrid"></div>
+        <p class="empty-state" id="shopEmpty" style="display:none;">No pieces match your filters. Try widening your search.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       PRODUCT DETAIL PAGE
+  ========================================================== -->
+  <section class="page" id="page-product" data-page="product">
+    <div class="product-detail-wrap" id="productDetailWrap"></div>
+    <section class="section">
+      <div class="section-head">
+        <p class="eyebrow">You May Also Love</p>
+        <h2>Related Pieces</h2>
+      </div>
+      <div class="product-grid" id="relatedGrid"></div>
+    </section>
+  </section>
+
+  <!-- =========================================================
+       CART PAGE
+  ========================================================== -->
+  <section class="page" id="page-cart" data-page="cart">
+    <div class="section-head">
+      <p class="eyebrow">Your Selection</p>
+      <h1>Shopping Bag</h1>
+    </div>
+    <div class="cart-layout">
+      <div class="cart-items" id="cartItemsList"></div>
+      <aside class="cart-summary">
+        <h3>Order Summary</h3>
+        <div class="promo-row">
+          <input type="text" id="promoInput" placeholder="Promo code">
+          <button class="btn btn-outline-dark" id="applyPromo">Apply</button>
+        </div>
+        <p class="form-msg" id="promoMsg"></p>
+        <div class="summary-line"><span>Subtotal</span><span id="cartSubtotal">$0.00</span></div>
+        <div class="summary-line" id="discountLine" style="display:none;"><span>Discount</span><span id="cartDiscount">-$0.00</span></div>
+        <div class="summary-line"><span>Shipping</span><span id="cartShipping">$0.00</span></div>
+        <div class="summary-line total"><span>Total</span><span id="cartTotal">$0.00</span></div>
+        <a href="#/checkout" class="btn btn-gold" style="width:100%;text-align:center;">Proceed to Checkout</a>
+        <a href="#/shop" class="text-link" style="display:block;text-align:center;margin-top:14px;">Continue Shopping</a>
+      </aside>
+    </div>
+    <p class="empty-state" id="cartEmpty" style="display:none;">Your bag is empty. <a href="#/shop">Start shopping →</a></p>
+  </section>
+
+  <!-- =========================================================
+       CHECKOUT PAGE
+  ========================================================== -->
+  <section class="page" id="page-checkout" data-page="checkout">
+    <div class="section-head">
+      <p class="eyebrow">Final Step</p>
+      <h1>Checkout</h1>
+    </div>
+    <div class="checkout-layout">
+      <form class="checkout-form" id="checkoutForm">
+        <div class="checkout-block">
+          <h3>1. Contact Details</h3>
+          <div class="form-row">
+            <input type="text" name="fullName" placeholder="Full Name" required>
+            <input type="email" name="email" placeholder="Email Address" required>
+          </div>
+          <input type="tel" name="phone" placeholder="Phone Number" required>
+        </div>
+        <div class="checkout-block">
+          <h3>2. Delivery Address</h3>
+          <input type="text" name="address" placeholder="Street Address" required>
+          <div class="form-row">
+            <input type="text" name="city" placeholder="City" required>
+            <input type="text" name="postal" placeholder="Postal Code" required>
+          </div>
+          <input type="text" name="country" placeholder="Country" required>
+        </div>
+        <div class="checkout-block">
+          <h3>3. Payment Method</h3>
+          <div class="payment-options">
+            <label class="pay-option"><input type="radio" name="payment" value="Card" checked><span>Credit / Debit Card</span></label>
+            <label class="pay-option"><input type="radio" name="payment" value="PayPal"><span>PayPal</span></label>
+            <label class="pay-option"><input type="radio" name="payment" value="COD"><span>Cash on Delivery</span></label>
+          </div>
+          <div class="form-row card-fields" id="cardFields">
+            <input type="text" name="cardNumber" placeholder="Card Number" maxlength="19">
+            <input type="text" name="cardExpiry" placeholder="MM/YY" maxlength="5">
+            <input type="text" name="cardCvv" placeholder="CVV" maxlength="3">
+          </div>
+        </div>
+        <button type="submit" class="btn btn-gold" style="width:100%;">Place Order</button>
+      </form>
+      <aside class="cart-summary checkout-summary">
+        <h3>Order Summary</h3>
+        <div id="checkoutItemsPreview"></div>
+        <div class="summary-line"><span>Subtotal</span><span id="checkoutSubtotal">$0.00</span></div>
+        <div class="summary-line"><span>Shipping</span><span id="checkoutShipping">$0.00</span></div>
+        <div class="summary-line total"><span>Total</span><span id="checkoutTotal">$0.00</span></div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       ORDER CONFIRMATION PAGE
+  ========================================================== -->
+  <section class="page" id="page-confirmation" data-page="confirmation">
+    <div class="confirmation-box">
+      <div class="confirmation-icon">✓</div>
+      <p class="eyebrow">Thank You</p>
+      <h1>Your order is confirmed</h1>
+      <p id="confirmationText">Order #LX0000 has been placed successfully.</p>
+      <div class="confirmation-actions">
+        <a href="#/account?tab=orders" class="btn btn-gold">Track Order</a>
+        <a href="#/shop" class="btn btn-outline-dark">Continue Shopping</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       LOGIN PAGE
+  ========================================================== -->
+  <section class="page" id="page-login" data-page="login">
+    <div class="auth-wrap">
+      <div class="auth-card">
+        <p class="eyebrow">Welcome Back</p>
+        <h1>Sign In</h1>
+        <form id="loginForm">
+          <input type="email" name="email" placeholder="Email Address" required>
+          <input type="password" name="password" placeholder="Password" required>
+          <button type="submit" class="btn btn-gold" style="width:100%;">Sign In</button>
+        </form>
+        <p class="form-msg" id="loginMsg"></p>
+        <p class="auth-hint">Demo admin — admin@luxora.com / admin123</p>
+        <p class="auth-switch">New to LUXORA? <a href="#/register">Create an account</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       REGISTER PAGE
+  ========================================================== -->
+  <section class="page" id="page-register" data-page="register">
+    <div class="auth-wrap">
+      <div class="auth-card">
+        <p class="eyebrow">Join The House</p>
+        <h1>Create Account</h1>
+        <form id="registerForm">
+          <input type="text" name="name" placeholder="Full Name" required>
+          <input type="email" name="email" placeholder="Email Address" required>
+          <input type="tel" name="phone" placeholder="Phone Number" required>
+          <input type="password" name="password" placeholder="Password" required minlength="4">
+          <button type="submit" class="btn btn-gold" style="width:100%;">Create Account</button>
+        </form>
+        <p class="form-msg" id="registerMsg"></p>
+        <p class="auth-switch">Already a member? <a href="#/login">Sign in</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       CUSTOMER ACCOUNT DASHBOARD
+  ========================================================== -->
+  <section class="page" id="page-account" data-page="account">
+    <div class="dashboard-layout">
+      <aside class="dashboard-side">
+        <div class="dashboard-user" id="dashboardUser"></div>
+        <nav class="dashboard-nav" id="accountNav">
+          <button data-tab="profile" class="dash-tab active">Profile</button>
+          <button data-tab="orders" class="dash-tab">Order History</button>
+          <button data-tab="tracking" class="dash-tab">Track Order</button>
+          <button data-tab="wishlist" class="dash-tab">Wishlist</button>
+          <button id="logoutBtn" class="dash-tab logout">Sign Out</button>
+        </nav>
+      </aside>
+      <div class="dashboard-content" id="accountContent"></div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       WISHLIST PAGE (standalone)
+  ========================================================== -->
+  <section class="page" id="page-wishlist" data-page="wishlist">
+    <div class="section-head">
+      <p class="eyebrow">Saved For Later</p>
+      <h1>Your Wishlist</h1>
+    </div>
+    <div class="product-grid" id="wishlistGrid"></div>
+    <p class="empty-state" id="wishlistEmpty" style="display:none;">Nothing saved yet. <a href="#/shop">Browse the collection →</a></p>
+  </section>
+
+  <!-- =========================================================
+       ADMIN DASHBOARD
+  ========================================================== -->
+  <section class="page" id="page-admin" data-page="admin">
+    <div class="dashboard-layout">
+      <aside class="dashboard-side">
+        <div class="dashboard-user"><p class="eyebrow">Admin Panel</p><h4>LUXORA HQ</h4></div>
+        <nav class="dashboard-nav" id="adminNav">
+          <button data-tab="overview" class="dash-tab active">Sales Overview</button>
+          <button data-tab="products" class="dash-tab">Products</button>
+          <button data-tab="orders" class="dash-tab">Orders</button>
+          <button data-tab="customers" class="dash-tab">Customers</button>
+          <button data-tab="stock" class="dash-tab">Stock</button>
+          <button id="adminLogoutBtn" class="dash-tab logout">Sign Out</button>
+        </nav>
+      </aside>
+      <div class="dashboard-content" id="adminContent"></div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       404
+  ========================================================== -->
+  <section class="page" id="page-notfound" data-page="notfound">
+    <div class="confirmation-box">
+      <p class="eyebrow">404</p>
+      <h1>This page has left the atelier</h1>
+      <a href="#/home" class="btn btn-gold">Return Home</a>
+    </div>
+  </section>
+
+</main>
+
+<!-- Product Quick Modal -->
+<div class="modal-backdrop" id="modalBackdrop">
+  <div class="modal-box" id="modalBox"></div>
+</div>
+
+<!-- Toast -->
+<div class="toast" id="toast"></div>
+
+<!-- ===== FOOTER ===== -->
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <p class="logo">LUXORA</p>
+      <p>An independent luxury house for those who dress with intention. Est. digital atelier, 2026.</p>
+    </div>
+    <div class="footer-col">
+      <h5>Shop</h5>
+      <a href="#/shop?cat=Women">Women</a>
+      <a href="#/shop?cat=Men">Men</a>
+      <a href="#/shop?cat=Shoes">Shoes</a>
+      <a href="#/shop?cat=Bags">Bags</a>
+      <a href="#/shop?cat=Sale">Sale</a>
+    </div>
+    <div class="footer-col">
+      <h5>The House</h5>
+      <a href="#/account">My Account</a>
+      <a href="#/cart">Shopping Bag</a>
+      <a href="#/wishlist">Wishlist</a>
+      <a href="#/admin">Admin Panel</a>
+    </div>
+    <div class="footer-col">
+      <h5>Client Care</h5>
+      <a href="#">Shipping & Returns</a>
+      <a href="#">Size Guide</a>
+      <a href="#">Contact Us</a>
+      <a href="#">Store Locator</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 LUXORA. All rights reserved.</p>
+    <p class="footer-payments">VISA · MASTERCARD · AMEX · PAYPAL</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
